@@ -24,7 +24,7 @@ GROUP BY status;
 SELECT * FROM tickets
 ORDER BY created_date DESC, ticket_id DESC;
 
--- Update a resolved ticket
+-- Mark ticket 1 as resolved
 UPDATE tickets
 SET status = 'Resolved'
 WHERE ticket_id = 1;
